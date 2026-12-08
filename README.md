@@ -1,8 +1,6 @@
 <!--타이틀 부분-->
 [![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Welcome+My+Github🥰;I'm+SteamedEggMaster!;&font=VT323&size=35&vCenter=true&color=00BFFF)](https://git.io/typing-svg)
 <div align="left">
-  <text> • 🖥 DevOps Engineer </text>
-  <br>
   <text> • 💌 cksdud5014@naver.com </text>
   <br>
   <text> • 🌍 Korean </text>
@@ -21,10 +19,3 @@
 |------|-------------|
 | [teleport-plugin-slack-access-request](https://github.com/teletwoboy/teleport-plugin-slack-access-request) | Teleport 오픈소스의 Access Request 기능을 확장한 슬랙 플러그인 |
 | [terraform-google-multi-env](https://github.com/steamedEggMaster/terraform-google-multi-env) | 멀티 환경 운영 가능한 Terraform Module |
-## Interests
-- Cloud Vendor Independent OpenSource
-  - Kubernetes, ArgoCD, Grafana, ...
-- IaC Language
-  - HCL-Terraform
-- Language
-  - Java / Springboot, Go / Frameworkless
